@@ -8,7 +8,7 @@
 
 🔭 **I’m currently working on:** [Mahjong Helper](https://github.com/daria-295/mahjong-helper) — *[Python, Probability, AI]*
 
-⚡ **Recently finished:** [AWS portfolio](https://github.com/daria-295/aws-portfolio) — *[HTML, CSS, AWS S3]*
+⚡ **Recently finished:** [AWS portfolio](https://github.com/daria-295/aws-portfolio) — *[Java 21, HTML, CSS, AWS S3, Lambda, DynamoDB]*
 
 💬 **Open for:** Hackathons, scientific research collaborations!
 
@@ -38,5 +38,5 @@
 </p>
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daria-295&layout=donut&theme=transparent" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daria-295&layout=donut&theme=transparent&size_weight=0.5&count_weight=0.5&v=2" alt="Top Languages" />
 </p>
