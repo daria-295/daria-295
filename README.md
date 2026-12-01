@@ -8,7 +8,7 @@
 
 🔭 **I’m currently working on:** [Mahjong Helper](https://github.com/daria-295/mahjong-helper) — *[Python, Probability, AI]*
 
-⚡ **Recently finished:** [Budget Tracker](https://github.com/daria-295/Budget-Tracker) — *[Python, Flask, Google API]*
+⚡ **Recently finished:** [AWS portfolio](https://github.com/daria-295/aws-portfolio) — *[HTML, CSS, AWS S3]*
 
 💬 **Open for:** Hackathons, scientific research collaborations!
 
